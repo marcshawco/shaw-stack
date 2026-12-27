@@ -106,7 +106,8 @@ These stay live in Marc's own system; they are simply not part of the published 
   FILE Dec 27, 2026: https://muse.ai/join, code NTDBNQ (redeem in Settings within 48h
   of joining; both sides get 1 billion Muse tokens) — live in SKILL.md. Wispr Flow
   link ON FILE Dec 27, 2026: https://wisprflow.ai/r/MARCUS304170 (free month of Pro)
-  — live in SKILL.md. Both referral links placed; nothing published yet.
+  — live in SKILL.md. Both referral links placed. PUBLISHED Dec 27, 2026:
+  https://github.com/marcshawco/shaw-stack (public; v0.5 push commit 66a8e85).
 - Demand signal: Marc's r/MuseAgent comment teasing the stack — 30 upvotes, 5,330 views,
   10+ replies asking for it ("Send it over when done", "share here plz", "Let me get that").
 - YouTube explainer video planned after the build.
