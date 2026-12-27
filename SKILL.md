@@ -324,9 +324,15 @@ creator a small credit at no cost to you:
 ## Credits and license
 
 Created by Marc Shaw, from his own daily command language, Nov 30 – Dec 26, 2026.
-Catch Up is inspired by tstack by Theo (t3dotgg), MIT license, credited above and
-rewritten. Council is the LLM Council Prompt by Mariah (Learn AI With Mariah),
-adopted with credit; the original ships as COUNCIL.md. Nothing else here is borrowed. Structure and documentation patterns were
-studied from tstack, Matt Pocock's skills, Cursor's pstack, Garry Tan's gstack, and
-Andrej Karpathy's llm-wiki idea file. Ideas are not code; no text was copied from
-any of them.
+Catch Up is inspired by tstack by Theo Browne (t3dotgg), MIT license, credited
+above and rewritten: https://github.com/t3dotgg/tstack. Council is the LLM Council
+Prompt by Mariah (Learn AI With Mariah), adopted with credit; the original ships
+as COUNCIL.md: https://learnaiwithmariah.com/guides/llm-council-prompt/. Nothing
+else here is borrowed. Structure and documentation patterns were studied from
+tstack (above), Matt Pocock's skills (https://github.com/mattpocock/skills,
+MIT), poteto's pstack in Cursor's plugins collection
+(https://github.com/cursor/plugins), Garry Tan's gstack
+(https://github.com/garrytan/gstack, MIT), and Andrej Karpathy's llm-wiki idea
+file (https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f). Full
+credit for each, with links, is in STUDY.md. Ideas are not code; no text was
+copied from any of them.

@@ -2,7 +2,18 @@
 What the five reference stacks do in their documentation, and the exact pattern
 SHAW STACK takes from each. Read by Talia at Marc's direction before drafting SKILL.md.
 
-## 1. t3dotgg/tstack (Theo) — MIT
+**Full credit:** SHAW STACK's documentation structure was studied from the five
+works below, with gratitude. Patterns and ideas only; no text, code, or wording was
+copied from any of them. Each creator keeps all rights in their own work under
+their own license.
+
+1. **tstack** by Theo Browne (t3dotgg) — https://github.com/t3dotgg/tstack (MIT)
+2. **llm-wiki** idea file by Andrej Karpathy — https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f
+3. **skills** by Matt Pocock — https://github.com/mattpocock/skills (MIT)
+4. **pstack** by poteto, in Cursor's plugins collection — https://github.com/cursor/plugins
+5. **gstack** by Garry Tan — https://github.com/garrytan/gstack (MIT)
+
+## 1. t3dotgg/tstack (Theo) — MIT — https://github.com/t3dotgg/tstack
 - README is one table: Skill | Say | What it does. The trigger phrase IS the product;
   each skill gets exactly one line.
 - Skills live as separate folders and compose: the README names which skills call
@@ -13,7 +24,7 @@ SHAW STACK takes from each. Read by Talia at Marc's direction before drafting SK
 TAKE FOR SHAW STACK: trigger table up top; keep all personal config (waking hours,
 calendar choice, voice) OUT of the skill and in the user's own agent files.
 
-## 2. Karpathy llm-wiki gist — idea file pattern
+## 2. Karpathy llm-wiki gist — idea file pattern — https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f
 - The whole doc is designed to be copy-pasted to your own agent; the agent builds
   the specifics in collaboration with the user. Intentionally abstract and modular:
   "pick what's useful, ignore what isn't."
@@ -24,7 +35,7 @@ TAKE FOR SHAW STACK: a single-file SKILL.md in this idea-file style is a legitim
 distribution format (and matches Skill Harbor's copy-paste install). Name every
 command as a verb-phrase trigger; structure = idea, then operations, then setup.
 
-## 3. mattpocock/skills — MIT (357K stars)
+## 3. mattpocock/skills — MIT (357K stars) — https://github.com/mattpocock/skills
 - Skills are "small, easy to adapt, and composable"; they deliberately do NOT own
   the whole process or take away user control.
 - Hard split: USER-invoked skills (only fire when typed; they orchestrate) vs
@@ -42,7 +53,7 @@ TAKE FOR SHAW STACK: mark every command USER-invoked only; add a one-time setup
 step (waking hours, calendar, voice-note capability); open the README with the
 failure modes each command kills; keep a CHANGELOG and version number.
 
-## 4. cursor/plugins pstack (poteto) — Cursor plugin
+## 4. cursor/plugins pstack (poteto) — Cursor plugin — https://github.com/cursor/plugins
 - ONE main entry skill (/poteto-mode) routes to 22 playbooks; the user learns one
   word and the mode skill runs the situational skills for them. A help skill
   (/poteto-help) exists purely for "which skill fits my situation?"
@@ -56,7 +67,7 @@ TAKE FOR SHAW STACK: add a "use it when" column; expand every command definition
 into concrete steps the agent executes on hearing it; include 2-3 real example
 utterances per command in the README.
 
-## 5. garrytan/gstack (Garry Tan) — MIT (145K stars)
+## 5. garrytan/gstack (Garry Tan) — MIT (145K stars) — https://github.com/garrytan/gstack
 - Evidence culture: evals published with wins AND losses, on the record; "We delete
   what loses." Claims stay honest or the skill gets cut.
 - Install is one sentence to your agent: "Install gstack from <url>."
