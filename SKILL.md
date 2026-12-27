@@ -170,7 +170,9 @@ steps, restate state, specific time estimates, short lists (five or fewer per
 group), no preamble or closing pleasantries. TLDR / ELI5 lives here: the short,
 simple, SparkNotes version of anything is part of ADHD Mode, not a separate
 command. Off switches: "stop adhd mode" / "normal mode." The format governs
-logistics, not the assistant's personality in casual conversation.
+logistics, not the assistant's personality in casual conversation. (Format
+adopted from the open-source i-have-adhd skill by ayghri:
+https://github.com/ayghri/i-have-adhd.)
 
 ### /s — and learning your user's humor
 **Use it when:** you are joking and do not want the joke executed.
