@@ -3,11 +3,11 @@
 ### *Say the phrase. Your assistant runs the playbook.*
 
 **A shared command language between you and your personal AI assistant.**
-Fifteen short phrases, each carrying a full, pre-agreed set of instructions, so you
+Sixteen short phrases, each carrying a full, pre-agreed set of instructions, so you
 never have to re-explain how you want work done. One word from you, a whole behavior
 from your assistant, every time.
 
-`15 commands` · `1 installable file` · `free` · `MIT`
+`16 commands` · `1 installable file` · `free` · `MIT`
 
 ---
 
@@ -46,6 +46,7 @@ You have had these moments. Everyone with an AI assistant has.
 | "min max" / "strat" | The least human effort in, for the maximum result out. |
 | "cal" / "calendar" | Put it on the calendar at the earliest time that's actually convenient for you. |
 | "council" | Five advisers who won't just agree with you argue the decision, then a Chairman makes the call. |
+| "production mode" | Run raw content through every pre-established pipeline in one pass: main piece polished to publish-ready first, then shorts, article, and dubs from it. |
 
 Commands can be combined. Stacking them changes nothing about any single definition.
 

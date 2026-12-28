@@ -1,11 +1,11 @@
 ---
 name: shaw-stack
-description: A shared command language between a user and their personal AI assistant. Fifteen short phrases that each carry a full, pre-agreed set of instructions, so the user never has to re-explain how they want work done. Say the phrase; the assistant runs the playbook.
+description: A shared command language between a user and their personal AI assistant. Sixteen short phrases that each carry a full, pre-agreed set of instructions, so the user never has to re-explain how they want work done. Say the phrase; the assistant runs the playbook.
 ---
 
 # SHAW STACK
 
-A personal assistant skill stack by Marc Shaw. Fifteen command phrases, coined and
+A personal assistant skill stack by Marc Shaw. Sixteen command phrases, coined and
 battle-tested in daily use with a personal AI assistant (Nov 30 – Dec 26, 2026).
 
 The idea: most friction with an AI assistant is re-explaining yourself. How hard to
@@ -37,6 +37,7 @@ them changes nothing about any single definition.
 | "min max" / "strat" | The least human effort in, for the maximum result out. |
 | "cal" / "calendar" | Put it on the calendar at the earliest time that's actually convenient for you. |
 | "council" | Five advisers who won't just agree with you argue the decision, then a Chairman makes the call. |
+| "production mode" | Run raw content through every pre-established pipeline in one pass: main piece polished to publish-ready first, then shorts, article, and dubs from it. |
 
 ## One-time setup
 
@@ -303,6 +304,35 @@ rerun with one assumption changed.
 **Credit:** The LLM Council Prompt by Mariah, Learn AI With Mariah —
 https://learnaiwithmariah.com/guides/llm-council-prompt/ — adopted into SHAW STACK
 with credit. The full original prompt ships with this stack as COUNCIL.md.
+
+### Production Mode
+**Use it when:** raw content exists and you want the whole content engine run,
+not one piece of it.
+**Definition:** Take the raw content and run it through ALL of the user's
+pre-established pipelines in a single pass, like a studio releasing a film on
+every platform at once. The user's pipelines are their own (defined in their
+workflow docs during setup); the command means all of them, in funnel order:
+1. **The main piece first.** Analyze the raw material properly before cutting:
+   read the transcript or source multiple times until the beginning, middle, and
+   end are clear. Cut what is dead: silences, filler words, bad takes,
+   repetition, the creator talking to themselves instead of to the audience.
+   Polish the main piece to publish-ready. Everything else is a subsidy that
+   only exists once the main piece is perfect.
+2. **Short-form derivatives.** Find the moments in the main piece that stand
+   alone and clip them. Quality over quantity: one great short beats four weak
+   ones.
+3. **The written version.** Turn the main piece into an article in the user's
+   own voice, illustrated with captures from the piece itself.
+4. **Dubbing.** Auto-dub the main piece into the user's standing language set
+   with the local models, so the content shows up even where the user does not
+   speak the language.
+**Rules:** check the user's taste/style reference folder fresh at the start of
+every run; they update it without announcing it. The user reviews finished work
+for quality only, like a manager: the assistant never hands back work the user
+has to finish. Production Mode is usually declared when the user will be away
+or asleep for hours; the work runs without them and the report waits. It posts
+nothing on its own unless the user's pipeline says so; finished work is staged
+for the user's quality check.
 
 ## Make it yours
 

@@ -176,6 +176,22 @@ creator's contribution was recognizing it belonged in the stack: big decisions
 deserve an argument, not an echo.
 **In everyday use:** "Council this: should I take the deal?"
 
+## Production Mode
+**Means:** raw content goes through every pre-established pipeline in one pass:
+the main long-form piece analyzed deeply and polished to publish-ready first,
+then short-form clips from inside it, then the article version in the creator's
+voice, then auto-dubs into his standing language set. The creator reviews for
+quality only, like a manager; he never finishes the assistant's work.
+**Born:** Dec 27, 2026, the day after the first full video pipeline run proved
+itself end to end. Once the machine existed (inbox, folders, transcript, edit,
+shorts, article, dubs), the only thing missing was a word that started all of
+it at once. The creator's image for it: a movie studio. One film, everywhere,
+simultaneously. The funnel doctrine came with the definition: the long-form
+piece is the product, and shorts, articles, and dubs are subsidies that only
+exist when the main piece is perfect.
+**In everyday use:** "Production mode." (Declared as he leaves or goes to
+sleep. The engine runs for hours; the report waits.)
+
 ---
 
 *Every phrase above started as one person's shorthand. Yours will start the same

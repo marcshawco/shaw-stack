@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.6 — Dec 27, 2026
+- **Production Mode** added (16 phrases): raw content through every
+  pre-established pipeline in one pass — main piece first, then shorts, article,
+  dubs. Funnel doctrine, taste-folder re-check rule, and manager-review bar
+  included in the definition.
+
 ## v0.5 — Dec 27, 2026
 - **/s** added: the facetious marker, plus the humor-learning rule. The creator's
   humor profile ships in SKILL.md as the worked example for learning a user's

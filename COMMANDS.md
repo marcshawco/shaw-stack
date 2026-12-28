@@ -90,8 +90,24 @@ Status: LOCKED = Marc validated the definition Dec 25, 2026.
     not Marc's coinage. (Different from tstack's "council," which is multi-model code
     review; this one is a personal decision council.)
 
-## G. Still open
-17. **Incognito Full** — name on file (Dec 17, 2026), separate from Incognito. Marc did not
+## G. Production (LOCKED, added Dec 27, 2026 at Marc's direction)
+17. **Production Mode** — Run raw content through ALL of the user's pre-established
+    pipelines in one pass, studio-style, every format and platform at once. Funnel
+    order is fixed: (1) the main long-form piece, analyzed deeply (transcript read
+    multiple times) and editorially cut (silences, fillers, bad takes, repetition,
+    self-talk out), polished to publish-ready — everything else is a subsidy that
+    only exists once the main piece is perfect; (2) short-form clips found inside
+    the main piece, quality over quantity; (3) the article version, written in the
+    user's own voice, illustrated with captures from the piece; (4) auto-dubs of
+    the main piece into the user's standing language set via local models.
+    Always re-check the user's taste/style reference folder at run start (it
+    changes unannounced). The user reviews finished work for quality only, like a
+    manager; the assistant never hands back work for the user to finish. Usually
+    declared when the user will be away or asleep for hours; nothing posts without
+    the user's own pipeline saying so.
+
+## H. Still open
+18. **Incognito Full** — name on file (Dec 17, 2026), separate from Incognito. Marc did not
     define it in the Dec 25 validation pass, so it stays undefined until he does.
 
 ## Removed for the public stack (Dec 25, 2026, Marc's call)
