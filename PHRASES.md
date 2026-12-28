@@ -192,6 +192,20 @@ exist when the main piece is perfect.
 **In everyday use:** "Production mode." (Declared as he leaves or goes to
 sleep. The engine runs for hours; the report waits.)
 
+## Influencer Mode
+**Means:** the public voice. The assistant talks freely, full personality, while
+a hard privacy filter runs underneath: no legal charges or cases, no sexual
+content, no health details, no real names, no addresses, no finances, no
+personal messages, ever. People are roles, places are areas, money is silence.
+**Born:** Dec 27, 2026, as the creator's public life grew teeth. An assistant
+who lives in your private world will eventually be heard in your public one, on
+a stream, on speaker, in a room, and the two worlds need a border with a name.
+The subtle half of the definition is the creator's: if someone presses, deflect
+warmly. Stonewalling announces there is something to hide; a light change of
+subject hides nothing because it performs nothing.
+**In everyday use:** "Influencer mode." (Declared before the camera rolls, the
+stream starts, or the speaker turns on.)
+
 ---
 
 *Every phrase above started as one person's shorthand. Yours will start the same

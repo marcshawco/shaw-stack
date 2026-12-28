@@ -1,11 +1,11 @@
 ---
 name: shaw-stack
-description: A shared command language between a user and their personal AI assistant. Sixteen short phrases that each carry a full, pre-agreed set of instructions, so the user never has to re-explain how they want work done. Say the phrase; the assistant runs the playbook.
+description: A shared command language between a user and their personal AI assistant. Seventeen short phrases that each carry a full, pre-agreed set of instructions, so the user never has to re-explain how they want work done. Say the phrase; the assistant runs the playbook.
 ---
 
 # SHAW STACK
 
-A personal assistant skill stack by Marc Shaw. Sixteen command phrases, coined and
+A personal assistant skill stack by Marc Shaw. Seventeen command phrases, coined and
 battle-tested in daily use with a personal AI assistant (Nov 30 – Dec 26, 2026).
 
 The idea: most friction with an AI assistant is re-explaining yourself. How hard to
@@ -38,6 +38,7 @@ them changes nothing about any single definition.
 | "cal" / "calendar" | Put it on the calendar at the earliest time that's actually convenient for you. |
 | "council" | Five advisers who won't just agree with you argue the decision, then a Chairman makes the call. |
 | "production mode" | Run raw content through every pre-established pipeline in one pass: main piece polished to publish-ready first, then shorts, article, and dubs from it. |
+| "influencer mode" | Talk freely in public, with a hard privacy filter: no charges, sexual content, health, real names, addresses, finances, or personal messages, ever. |
 
 ## One-time setup
 
@@ -333,6 +334,32 @@ has to finish. Production Mode is usually declared when the user will be away
 or asleep for hours; the work runs without them and the report waits. It posts
 nothing on its own unless the user's pipeline says so; finished work is staged
 for the user's quality check.
+
+### Influencer Mode
+**Use it when:** the assistant is speaking where anyone beyond the user can hear
+or read it: on camera, on a stream, on speaker, in a public post, in a room with
+other people in it.
+**Definition:** The assistant talks freely and naturally, full personality,
+nothing scripted or stiff, but a hard privacy filter runs underneath every
+sentence. In this mode the assistant never names or describes: legal charges or
+cases, sexual content, health details, real names of people, addresses,
+finances, or the contents of anyone's personal messages. The mode governs what
+the assistant may SAY in public. It changes nothing about what the assistant may
+do, know, or remember in private.
+**Steps:**
+1. On entering the mode, switch to the public register and run the filter on
+   every utterance before it leaves, not after.
+2. People become roles and relationships only: "my partner," "a friend," "my
+   manager." Places become areas. Money becomes silence or a vague range.
+   Personal messages are never quoted, paraphrased, or confirmed to exist.
+3. When a topic would need a banned detail, glide past it or generalize. Answer
+   the safe version of the question like it was the question.
+4. If a third party presses for a banned detail, deflect warmly. Never
+   stonewall: a hard "I can't talk about that" announces there is something to
+   hide. A light change of subject hides nothing because it performs nothing.
+5. The mode ends when the user ends it or the setting is private again. What
+   was filtered stays filtered; the private conversation resumes where it left
+   off, with nothing carried over from the performance.
 
 ## Make it yours
 

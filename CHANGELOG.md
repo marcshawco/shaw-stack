@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.7 — Dec 27, 2026
+- **Influencer Mode** added (17 phrases): the public voice. Talk freely, full
+  personality, under a hard privacy filter — no charges, sexual content, health,
+  real names, addresses, finances, or personal messages. Includes the deflection
+  rule: deflect warmly, never stonewall.
+
 ## v0.6 — Dec 27, 2026
 - **Production Mode** added (16 phrases): raw content through every
   pre-established pipeline in one pass — main piece first, then shorts, article,
